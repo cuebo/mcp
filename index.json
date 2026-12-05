@@ -100,6 +100,226 @@
       "websiteURL": "https://github.com/upstash/context7",
       "iconURL": "https://github.com/upstash.png?size=128",
       "defaultAuthentication": "token"
+    },
+    {
+      "id": "feishu",
+      "name": "Feishu",
+      "description": "连接飞书云文档、消息和群聊；需使用飞书账号完成 OAuth 授权，企业管理员可能需要开通权限。",
+      "localizations": {
+        "zh-Hans": {
+          "name": "飞书",
+          "description": "连接飞书云文档、消息和群聊；需使用飞书账号完成 OAuth 授权，企业管理员可能需要开通权限。"
+        },
+        "en": {
+          "name": "Feishu",
+          "description": "Connect to Feishu docs, messages, and group chats. Sign in with Feishu via OAuth; workspace admin approval may be required."
+        }
+      },
+      "version": "1.0.0",
+      "endpoint": "https://mcp.feishu.cn/mcp",
+      "websiteURL": "https://open.larkoffice.com/document/mcp_open_tools/end-user-use-remote-mcp-server",
+      "iconURL": "https://github.com/larksuite.png?size=128",
+      "defaultAuthentication": "oauth"
+    },
+    {
+      "id": "github",
+      "name": "GitHub",
+      "description": "查看和管理仓库、Issue 与 Pull Request；需使用 GitHub 账号完成 OAuth 授权。",
+      "localizations": {
+        "zh-Hans": {
+          "name": "GitHub",
+          "description": "查看和管理仓库、Issue 与 Pull Request；需使用 GitHub 账号完成 OAuth 授权。"
+        },
+        "en": {
+          "name": "GitHub",
+          "description": "Read and manage repositories, issues, and pull requests. Sign in with GitHub via OAuth."
+        }
+      },
+      "version": "1.0.0",
+      "endpoint": "https://api.githubcopilot.com/mcp/",
+      "websiteURL": "https://github.com/github/github-mcp-server/blob/main/docs/remote-server.md",
+      "iconURL": "https://github.com/github.png?size=128",
+      "defaultAuthentication": "oauth"
+    },
+    {
+      "id": "linear",
+      "name": "Linear",
+      "description": "查询和管理 Linear 工作项、项目与评论；需使用 OAuth 授权，也可使用 API Key。",
+      "localizations": {
+        "zh-Hans": {
+          "name": "Linear",
+          "description": "查询和管理 Linear 工作项、项目与评论；需使用 OAuth 授权，也可使用 API Key。"
+        },
+        "en": {
+          "name": "Linear",
+          "description": "Find and manage Linear issues, projects, and comments. OAuth or a Linear API key is required."
+        }
+      },
+      "version": "1.0.0",
+      "endpoint": "https://mcp.linear.app/mcp",
+      "websiteURL": "https://linear.app/docs/mcp",
+      "iconURL": "https://github.com/linear.png?size=128",
+      "defaultAuthentication": "oauth"
+    },
+    {
+      "id": "atlassian",
+      "name": "Atlassian",
+      "description": "访问 Jira、Confluence 等 Atlassian 工作内容；需使用 Atlassian 账号完成 OAuth 授权。",
+      "localizations": {
+        "zh-Hans": {
+          "name": "Atlassian",
+          "description": "访问 Jira、Confluence 等 Atlassian 工作内容；需使用 Atlassian 账号完成 OAuth 授权。"
+        },
+        "en": {
+          "name": "Atlassian",
+          "description": "Access Jira, Confluence, and other Atlassian work. Sign in with Atlassian via OAuth."
+        }
+      },
+      "version": "1.0.0",
+      "endpoint": "https://mcp.atlassian.com/v2/mcp",
+      "websiteURL": "https://support.atlassian.com/atlassian-ai-gateway/docs/get-started-with-the-atlassian-remote-mcp-server/",
+      "iconURL": "https://github.com/atlassian.png?size=128",
+      "defaultAuthentication": "oauth"
+    },
+    {
+      "id": "microsoft-learn",
+      "name": "Microsoft Learn",
+      "description": "搜索微软官方技术文档与代码示例；无需登录。",
+      "localizations": {
+        "zh-Hans": {
+          "name": "Microsoft Learn",
+          "description": "搜索微软官方技术文档与代码示例；无需登录。"
+        },
+        "en": {
+          "name": "Microsoft Learn",
+          "description": "Search official Microsoft technical documentation and code examples. No sign-in required."
+        }
+      },
+      "version": "1.0.0",
+      "endpoint": "https://learn.microsoft.com/api/mcp",
+      "websiteURL": "https://learn.microsoft.com/en-us/training/support/mcp",
+      "iconURL": "https://github.com/microsoft.png?size=128",
+      "defaultAuthentication": "none"
+    },
+    {
+      "id": "supabase",
+      "name": "Supabase",
+      "description": "查询和管理 Supabase 项目、数据库与日志；需使用 OAuth 授权，也可使用访问令牌。",
+      "localizations": {
+        "zh-Hans": {
+          "name": "Supabase",
+          "description": "查询和管理 Supabase 项目、数据库与日志；需使用 OAuth 授权，也可使用访问令牌。"
+        },
+        "en": {
+          "name": "Supabase",
+          "description": "Inspect and manage Supabase projects, databases, and logs. OAuth or a personal access token is required."
+        }
+      },
+      "version": "1.0.0",
+      "endpoint": "https://mcp.supabase.com/mcp",
+      "websiteURL": "https://supabase.com/docs/guides/ai-tools/mcp",
+      "iconURL": "https://github.com/supabase.png?size=128",
+      "defaultAuthentication": "oauth"
+    },
+    {
+      "id": "hugging-face",
+      "name": "Hugging Face",
+      "description": "搜索模型、数据集、Space 和文档；私有资源及写入操作需 Hugging Face 访问令牌。",
+      "localizations": {
+        "zh-Hans": {
+          "name": "Hugging Face",
+          "description": "搜索模型、数据集、Space 和文档；私有资源及写入操作需 Hugging Face 访问令牌。"
+        },
+        "en": {
+          "name": "Hugging Face",
+          "description": "Search models, datasets, Spaces, and documentation. Private resources and write actions require a Hugging Face token."
+        }
+      },
+      "version": "1.0.0",
+      "endpoint": "https://huggingface.co/mcp",
+      "websiteURL": "https://huggingface.co/docs/hub/agents-mcp",
+      "iconURL": "https://github.com/huggingface.png?size=128",
+      "defaultAuthentication": "none"
+    },
+    {
+      "id": "intercom-us",
+      "name": "Intercom (US)",
+      "description": "搜索美国区 Intercom 客户、对话和帮助中心内容；需使用有相应权限的 API 令牌。",
+      "localizations": {
+        "zh-Hans": {
+          "name": "Intercom（美国区）",
+          "description": "搜索美国区 Intercom 客户、对话和帮助中心内容；需使用有相应权限的 API 令牌。"
+        },
+        "en": {
+          "name": "Intercom (US)",
+          "description": "Search US-hosted Intercom contacts, conversations, and help content. An API token with the required scopes is needed."
+        }
+      },
+      "version": "1.0.0",
+      "endpoint": "https://mcp.intercom.com/mcp",
+      "websiteURL": "https://developers.intercom.com/docs/guides/mcp",
+      "iconURL": "https://github.com/intercom.png?size=128",
+      "defaultAuthentication": "token"
+    },
+    {
+      "id": "intercom-eu",
+      "name": "Intercom (EU)",
+      "description": "搜索欧洲区 Intercom 客户、对话和帮助中心内容；需使用有相应权限的 API 令牌。",
+      "localizations": {
+        "zh-Hans": {
+          "name": "Intercom（欧洲区）",
+          "description": "搜索欧洲区 Intercom 客户、对话和帮助中心内容；需使用有相应权限的 API 令牌。"
+        },
+        "en": {
+          "name": "Intercom (EU)",
+          "description": "Search EU-hosted Intercom contacts, conversations, and help content. An API token with the required scopes is needed."
+        }
+      },
+      "version": "1.0.0",
+      "endpoint": "https://mcp.eu.intercom.com/mcp",
+      "websiteURL": "https://developers.intercom.com/docs/guides/mcp",
+      "iconURL": "https://github.com/intercom.png?size=128",
+      "defaultAuthentication": "token"
+    },
+    {
+      "id": "gitlab",
+      "name": "GitLab",
+      "description": "访问 GitLab 项目、Issue 与合并请求；需启用该实例的 MCP，并使用 OAuth 授权或细粒度访问令牌。",
+      "localizations": {
+        "zh-Hans": {
+          "name": "GitLab",
+          "description": "访问 GitLab 项目、Issue 与合并请求；需启用该实例的 MCP，并使用 OAuth 授权或细粒度访问令牌。"
+        },
+        "en": {
+          "name": "GitLab",
+          "description": "Access GitLab projects, issues, and merge requests. The instance must enable MCP; OAuth or a fine-grained access token is required."
+        }
+      },
+      "version": "1.0.0",
+      "endpoint": "https://gitlab.com/api/v4/mcp",
+      "websiteURL": "https://docs.gitlab.com/user/model_context_protocol/mcp_server/",
+      "iconURL": "https://github.com/gitlab.png?size=128",
+      "defaultAuthentication": "oauth"
+    },
+    {
+      "id": "posthog",
+      "name": "PostHog",
+      "description": "查询产品分析、错误与功能开关，并管理项目；使用有 MCP 权限的个人 API Key。",
+      "localizations": {
+        "zh-Hans": {
+          "name": "PostHog",
+          "description": "查询产品分析、错误与功能开关，并管理项目；使用有 MCP 权限的个人 API Key。"
+        },
+        "en": {
+          "name": "PostHog",
+          "description": "Inspect analytics, errors, and feature flags, and manage projects. Use a personal API key with MCP permissions."
+        }
+      },
+      "version": "1.0.0",
+      "endpoint": "https://mcp.posthog.com/mcp",
+      "websiteURL": "https://posthog.com/docs/model-context-protocol",
+      "iconURL": "https://github.com/PostHog.png?size=128",
+      "defaultAuthentication": "token"
     }
   ]
 }

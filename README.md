@@ -25,3 +25,15 @@ Run `python3 scripts/validate.py` before publishing. Update the catalog revision
 | Sentry | [Sentry MCP](https://mcp.sentry.dev/) |
 | Stripe | [Stripe MCP](https://docs.stripe.com/mcp) |
 | Context7 | [Context7 MCP](https://github.com/upstash/context7) |
+| 飞书 / Feishu | [Remote MCP setup](https://open.larkoffice.com/document/mcp_open_tools/end-user-use-remote-mcp-server) |
+| GitHub | [Remote MCP server](https://github.com/github/github-mcp-server/blob/main/docs/remote-server.md) |
+| Linear | [Linear MCP](https://linear.app/docs/mcp) |
+| Atlassian | [Atlassian MCP](https://support.atlassian.com/atlassian-ai-gateway/docs/get-started-with-the-atlassian-remote-mcp-server/) |
+| Microsoft Learn | [Learn MCP](https://learn.microsoft.com/en-us/training/support/mcp) |
+| Supabase | [Supabase MCP](https://supabase.com/docs/guides/ai-tools/mcp) |
+| Hugging Face | [Hugging Face MCP](https://huggingface.co/docs/hub/agents-mcp) |
+| Intercom US / EU | [Intercom MCP](https://developers.intercom.com/docs/guides/mcp) |
+| GitLab.com | [GitLab MCP](https://docs.gitlab.com/user/model_context_protocol/mcp_server/) |
+| PostHog | [PostHog MCP](https://posthog.com/docs/model-context-protocol/) |
+
+See [provider survey and compatibility gaps](RESEARCH-2026-12-05.md) for the review of domestic providers and services requiring a different authentication flow.
