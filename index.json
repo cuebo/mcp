@@ -102,44 +102,24 @@
       "defaultAuthentication": "token"
     },
     {
-      "id": "feishu",
-      "name": "Feishu",
-      "description": "连接飞书云文档、消息和群聊；需使用飞书账号完成 OAuth 授权，企业管理员可能需要开通权限。",
-      "localizations": {
-        "zh-Hans": {
-          "name": "飞书",
-          "description": "连接飞书云文档、消息和群聊；需使用飞书账号完成 OAuth 授权，企业管理员可能需要开通权限。"
-        },
-        "en": {
-          "name": "Feishu",
-          "description": "Connect to Feishu docs, messages, and group chats. Sign in with Feishu via OAuth; workspace admin approval may be required."
-        }
-      },
-      "version": "1.0.0",
-      "endpoint": "https://mcp.feishu.cn/mcp",
-      "websiteURL": "https://open.larkoffice.com/document/mcp_open_tools/end-user-use-remote-mcp-server",
-      "iconURL": "https://github.com/larksuite.png?size=128",
-      "defaultAuthentication": "oauth"
-    },
-    {
       "id": "github",
       "name": "GitHub",
-      "description": "查看和管理仓库、Issue 与 Pull Request；需使用 GitHub 账号完成 OAuth 授权。",
+      "description": "查看和管理仓库、Issue 与 Pull Request；连接时需填写 GitHub 个人访问令牌。",
       "localizations": {
         "zh-Hans": {
           "name": "GitHub",
-          "description": "查看和管理仓库、Issue 与 Pull Request；需使用 GitHub 账号完成 OAuth 授权。"
+          "description": "查看和管理仓库、Issue 与 Pull Request；连接时需填写 GitHub 个人访问令牌。"
         },
         "en": {
           "name": "GitHub",
-          "description": "Read and manage repositories, issues, and pull requests. Sign in with GitHub via OAuth."
+          "description": "Read and manage repositories, issues, and pull requests. Connect with a GitHub personal access token."
         }
       },
-      "version": "1.0.0",
+      "version": "1.0.1",
       "endpoint": "https://api.githubcopilot.com/mcp/",
-      "websiteURL": "https://github.com/github/github-mcp-server/blob/main/docs/remote-server.md",
+      "websiteURL": "https://github.com/github/github-mcp-server/blob/main/docs/host-integration.md",
       "iconURL": "https://github.com/github.png?size=128",
-      "defaultAuthentication": "oauth"
+      "defaultAuthentication": "token"
     },
     {
       "id": "linear",
