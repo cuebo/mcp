@@ -15,9 +15,11 @@
           "description": "Search, create, and edit Notion pages and databases. OAuth authorization is required."
         }
       },
-      "version": "1.0.0",
+      "version": "1.0.1",
       "endpoint": "https://mcp.notion.com/mcp",
-      "websiteURL": "https://developers.notion.com/guides/mcp/get-started-with-mcp"
+      "websiteURL": "https://developers.notion.com/guides/mcp/get-started-with-mcp",
+      "iconURL": "https://github.com/Notion.png?size=128",
+      "defaultAuthentication": "oauth"
     },
     {
       "id": "cloudflare",
@@ -33,9 +35,11 @@
           "description": "Inspect and manage Cloudflare DNS, Workers, R2, and other resources. OAuth authorization is required."
         }
       },
-      "version": "1.0.0",
+      "version": "1.0.1",
       "endpoint": "https://mcp.cloudflare.com/mcp",
-      "websiteURL": "https://developers.cloudflare.com/agents/model-context-protocol/cloudflare/servers-for-cloudflare/"
+      "websiteURL": "https://developers.cloudflare.com/agents/model-context-protocol/cloudflare/servers-for-cloudflare/",
+      "iconURL": "https://github.com/cloudflare.png?size=128",
+      "defaultAuthentication": "oauth"
     },
     {
       "id": "sentry",
@@ -51,9 +55,11 @@
           "description": "Search errors, analyze performance, and manage Sentry projects. OAuth authorization is required."
         }
       },
-      "version": "1.0.0",
+      "version": "1.0.1",
       "endpoint": "https://mcp.sentry.dev/mcp",
-      "websiteURL": "https://mcp.sentry.dev/"
+      "websiteURL": "https://mcp.sentry.dev/",
+      "iconURL": "https://github.com/getsentry.png?size=128",
+      "defaultAuthentication": "oauth"
     },
     {
       "id": "stripe",
@@ -69,9 +75,11 @@
           "description": "Access Stripe business data and developer documentation. OAuth or an Agent API key is required."
         }
       },
-      "version": "1.0.0",
+      "version": "1.0.1",
       "endpoint": "https://mcp.stripe.com",
-      "websiteURL": "https://docs.stripe.com/mcp"
+      "websiteURL": "https://docs.stripe.com/mcp",
+      "iconURL": "https://github.com/stripe.png?size=128",
+      "defaultAuthentication": "oauth"
     },
     {
       "id": "context7",
@@ -87,9 +95,11 @@
           "description": "Retrieve current library documentation and examples. A Context7 API key is required."
         }
       },
-      "version": "1.0.0",
+      "version": "1.0.1",
       "endpoint": "https://mcp.context7.com/mcp",
-      "websiteURL": "https://github.com/upstash/context7"
+      "websiteURL": "https://github.com/upstash/context7",
+      "iconURL": "https://github.com/upstash.png?size=128",
+      "defaultAuthentication": "token"
     }
   ]
 }
