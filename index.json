@@ -1,4 +1,95 @@
 {
   "schemaVersion": 1,
-  "servers": []
+  "servers": [
+    {
+      "id": "notion",
+      "name": "Notion",
+      "description": "搜索、创建和编辑 Notion 页面与数据库；连接时需要 OAuth 授权。",
+      "localizations": {
+        "zh-Hans": {
+          "name": "Notion",
+          "description": "搜索、创建和编辑 Notion 页面与数据库；连接时需要 OAuth 授权。"
+        },
+        "en": {
+          "name": "Notion",
+          "description": "Search, create, and edit Notion pages and databases. OAuth authorization is required."
+        }
+      },
+      "version": "1.0.0",
+      "endpoint": "https://mcp.notion.com/mcp",
+      "websiteURL": "https://developers.notion.com/guides/mcp/get-started-with-mcp"
+    },
+    {
+      "id": "cloudflare",
+      "name": "Cloudflare",
+      "description": "查询并管理 Cloudflare DNS、Workers、R2 等资源；连接时需要 OAuth 授权。",
+      "localizations": {
+        "zh-Hans": {
+          "name": "Cloudflare",
+          "description": "查询并管理 Cloudflare DNS、Workers、R2 等资源；连接时需要 OAuth 授权。"
+        },
+        "en": {
+          "name": "Cloudflare",
+          "description": "Inspect and manage Cloudflare DNS, Workers, R2, and other resources. OAuth authorization is required."
+        }
+      },
+      "version": "1.0.0",
+      "endpoint": "https://mcp.cloudflare.com/mcp",
+      "websiteURL": "https://developers.cloudflare.com/agents/model-context-protocol/cloudflare/servers-for-cloudflare/"
+    },
+    {
+      "id": "sentry",
+      "name": "Sentry",
+      "description": "检索错误、分析性能并管理 Sentry 项目；连接时需要 OAuth 授权。",
+      "localizations": {
+        "zh-Hans": {
+          "name": "Sentry",
+          "description": "检索错误、分析性能并管理 Sentry 项目；连接时需要 OAuth 授权。"
+        },
+        "en": {
+          "name": "Sentry",
+          "description": "Search errors, analyze performance, and manage Sentry projects. OAuth authorization is required."
+        }
+      },
+      "version": "1.0.0",
+      "endpoint": "https://mcp.sentry.dev/mcp",
+      "websiteURL": "https://mcp.sentry.dev/"
+    },
+    {
+      "id": "stripe",
+      "name": "Stripe",
+      "description": "查询 Stripe 业务数据与开发文档；需要 OAuth 授权或 Agent API Key。",
+      "localizations": {
+        "zh-Hans": {
+          "name": "Stripe",
+          "description": "查询 Stripe 业务数据与开发文档；需要 OAuth 授权或 Agent API Key。"
+        },
+        "en": {
+          "name": "Stripe",
+          "description": "Access Stripe business data and developer documentation. OAuth or an Agent API key is required."
+        }
+      },
+      "version": "1.0.0",
+      "endpoint": "https://mcp.stripe.com",
+      "websiteURL": "https://docs.stripe.com/mcp"
+    },
+    {
+      "id": "context7",
+      "name": "Context7",
+      "description": "检索软件库的最新文档和示例；连接时需要 Context7 API Key。",
+      "localizations": {
+        "zh-Hans": {
+          "name": "Context7",
+          "description": "检索软件库的最新文档和示例；连接时需要 Context7 API Key。"
+        },
+        "en": {
+          "name": "Context7",
+          "description": "Retrieve current library documentation and examples. A Context7 API key is required."
+        }
+      },
+      "version": "1.0.0",
+      "endpoint": "https://mcp.context7.com/mcp",
+      "websiteURL": "https://github.com/upstash/context7"
+    }
+  ]
 }

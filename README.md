@@ -20,6 +20,8 @@ Run `python3 scripts/validate.py` before publishing. Update the catalog revision
 
 | Service | Provider documentation |
 | --- | --- |
-| GitHub | [Remote GitHub MCP Server](https://github.com/github/github-mcp-server/blob/main/docs/remote-server.md) |
-| Linear | [Linear MCP server](https://linear.app/docs/mcp) |
-| Google Health Developer Docs | [Google Health Developer MCP server](https://developers.google.com/health/mcp) |
+| Notion | [Notion MCP setup](https://developers.notion.com/guides/mcp/get-started-with-mcp) |
+| Cloudflare | [Cloudflare MCP servers](https://developers.cloudflare.com/agents/model-context-protocol/cloudflare/servers-for-cloudflare/) |
+| Sentry | [Sentry MCP](https://mcp.sentry.dev/) |
+| Stripe | [Stripe MCP](https://docs.stripe.com/mcp) |
+| Context7 | [Context7 MCP](https://github.com/upstash/context7) |
