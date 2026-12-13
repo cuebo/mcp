@@ -300,6 +300,26 @@
       "websiteURL": "https://posthog.com/docs/model-context-protocol",
       "iconURL": "https://github.com/PostHog.png?size=128",
       "defaultAuthentication": "token"
+    },
+    {
+      "id": "surge",
+      "name": "Surge",
+      "description": "连接此设备上的 Surge MCP，查看网络状态、规则、请求与日志，并管理策略和配置；需要 Surge iOS 6.0+ 的 MCP 功能及 HTTP API 密钥。",
+      "localizations": {
+        "zh-Hans": {
+          "name": "Surge",
+          "description": "连接此设备上的 Surge MCP，查看网络状态、规则、请求与日志，并管理策略和配置；需要 Surge iOS 6.0+ 的 MCP 功能及 HTTP API 密钥。"
+        },
+        "en": {
+          "name": "Surge",
+          "description": "Connect to Surge MCP on this device to inspect network status, rules, requests and logs, and manage policies and configuration. Requires Surge iOS 6.0+ with the MCP feature and an HTTP API key."
+        }
+      },
+      "version": "1.0.0",
+      "endpoint": "http://127.0.0.1:6171/v1/mcp",
+      "websiteURL": "https://manual.nssurge.com/tools/http-api.html",
+      "iconURL": "https://nssurge.com/apple-touch-icon.png",
+      "defaultAuthentication": "token"
     }
   ]
 }

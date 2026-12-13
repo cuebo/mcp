@@ -27,7 +27,10 @@ for server in catalog["servers"]:
     assert server["defaultAuthentication"] in {"none", "token", "oauth"}, server
     for field in ("endpoint", "websiteURL", "iconURL"):
         url = urlparse(server[field])
-        assert url.scheme == "https" and url.hostname and not url.username and not url.password and not url.fragment, server
+        allowed_schemes = {"http", "https"} if field == "endpoint" else {"https"}
+        assert url.scheme in allowed_schemes and url.hostname and not url.username and not url.password and not url.fragment, server
+        if field == "endpoint" and url.scheme == "http":
+            assert url.hostname == "127.0.0.1", server
         assert len(server[field]) <= 2048, server
         if field == "iconURL":
             assert url.port in (None, 443), server

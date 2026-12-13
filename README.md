@@ -6,12 +6,12 @@ This is Cuebo's independently maintained remote MCP catalog. The app reads [`ind
 
 ## 收录条件 / Listing requirements
 
-- 服务商公开提供固定 HTTPS 地址的 Streamable HTTP MCP 端点，并有官方文档可以核对。
+- 服务商公开提供固定 HTTPS 地址的 Streamable HTTP MCP 端点，或在用户设备的回环地址提供固定 HTTP 端点，并有官方文档可以核对。
 - 每条记录提供稳定 `id`、`endpoint`、`websiteURL`、HTTPS 图片地址 `iconURL`、默认鉴权方式 `defaultAuthentication`（`none`、`token` 或 `oauth`）、目录修订号 `version`，以及 `zh-Hans` 和 `en` 的 `name`、`description`。图标建议使用可在 iOS 上显示的 PNG/JPEG。`version` 是目录记录的修订号，不代表服务商的产品版本。
 - 描述应说明主要用途及鉴权要求。默认鉴权方式仅用于预选，可在 Agent 配置时切换。添加到商店会保存地址和展示元信息；每个 Agent 独立授权、读取工具列表并勾选要挂载的工具。
 - 不收录需要自定义请求头或动态 URL 模板才能连接的端点。
 
-- The provider must document a fixed HTTPS Streamable HTTP MCP endpoint.
+- The provider must document a fixed HTTPS Streamable HTTP MCP endpoint, or a fixed HTTP endpoint on the user's loopback interface.
 - Each entry needs a stable `id`, `endpoint`, `websiteURL`, HTTPS image `iconURL`, default auth mode `defaultAuthentication` (`none`, `token`, or `oauth`), catalog revision `version`, and both `zh-Hans` and `en` names and descriptions. Use an iOS-compatible PNG/JPEG icon. The catalog revision is not the provider's product version.
 - Describe the main use and authentication requirements. The default auth mode preselects the Agent configuration picker and can be changed. Adding a service saves its address and metadata; each Agent authorizes separately and selects its tools.
 - Endpoints requiring custom headers or URL templates are not listed.
@@ -34,5 +34,6 @@ Run `python3 scripts/validate.py` before publishing. Update the catalog revision
 | Intercom US / EU | [Intercom MCP](https://developers.intercom.com/docs/guides/mcp) |
 | GitLab.com | [GitLab MCP](https://docs.gitlab.com/user/model_context_protocol/mcp_server/) |
 | PostHog | [PostHog MCP](https://posthog.com/docs/model-context-protocol/) |
+| Surge | [Surge HTTP API and MCP](https://manual.nssurge.com/tools/http-api.html) — same-device address `127.0.0.1:6171`; requires Surge iOS 6.0+ and its MCP feature subscription; enable MCP, enter the HTTP API key, and edit the address if the port differs |
 
 See [provider survey and compatibility gaps](RESEARCH-2026-12-05.md) for the review of domestic providers and services requiring a different authentication flow.
