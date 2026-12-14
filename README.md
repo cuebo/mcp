@@ -35,5 +35,6 @@ Run `python3 scripts/validate.py` before publishing. Update the catalog revision
 | GitLab.com | [GitLab MCP](https://docs.gitlab.com/user/model_context_protocol/mcp_server/) |
 | PostHog | [PostHog MCP](https://posthog.com/docs/model-context-protocol/) |
 | Surge | [Surge HTTP API and MCP](https://manual.nssurge.com/tools/http-api.html) — same-device address `127.0.0.1:6171`; requires Surge iOS 6.0+ and its MCP feature subscription; enable MCP, enter the HTTP API key, and edit the address if the port differs |
+| nmBot | [nmBot MCP setup](https://github.com/nm-Team/nmbot-skills/blob/main/skills/nmbot-api/SKILL.md) — generate a Bearer token in the [nmBot panel](https://nmbot.nmnm.fun/) under Settings → MCP Configuration |
 
 See [provider survey and compatibility gaps](RESEARCH-2026-12-05.md) for the review of domestic providers and services requiring a different authentication flow.

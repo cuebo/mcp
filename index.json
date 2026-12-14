@@ -320,6 +320,26 @@
       "websiteURL": "https://manual.nssurge.com/tools/http-api.html",
       "iconURL": "https://nssurge.com/apple-touch-icon.png",
       "defaultAuthentication": "token"
+    },
+    {
+      "id": "nmbot",
+      "name": "nmBot",
+      "description": "管理 nmBot 的群组和频道设置，配置关键词回复与定时任务。请在 nmBot 面板的「设置 → MCP 配置」中生成访问令牌。",
+      "localizations": {
+        "zh-Hans": {
+          "name": "nmBot",
+          "description": "管理 nmBot 的群组和频道设置，配置关键词回复与定时任务。请在 nmBot 面板的「设置 → MCP 配置」中生成访问令牌。"
+        },
+        "en": {
+          "name": "nmBot",
+          "description": "Manage nmBot group and channel settings, keyword replies, and scheduled tasks. Generate an access token in the nmBot panel under Settings → MCP Configuration."
+        }
+      },
+      "version": "1.0.0",
+      "endpoint": "https://nmbot-api.nmnm.fun/mcp",
+      "websiteURL": "https://nmbot.nmnm.fun/",
+      "iconURL": "https://github.com/nm-Team.png?size=128",
+      "defaultAuthentication": "token"
     }
   ]
 }
