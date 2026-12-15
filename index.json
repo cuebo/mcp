@@ -340,6 +340,26 @@
       "websiteURL": "https://nmbot.nmnm.fun/",
       "iconURL": "https://github.com/nm-Team.png?size=128",
       "defaultAuthentication": "token"
+    },
+    {
+      "id": "gmail",
+      "name": "Gmail",
+      "description": "搜索和读取 Gmail 邮件，也可按授权范围管理草稿和发送邮件。请在 Google Cloud 启用 Gmail MCP API，并使用为 AI Agent 创建的 OAuth 客户端授权。",
+      "localizations": {
+        "zh-Hans": {
+          "name": "Gmail",
+          "description": "搜索和读取 Gmail 邮件，也可按授权范围管理草稿和发送邮件。请在 Google Cloud 启用 Gmail MCP API，并使用为 AI Agent 创建的 OAuth 客户端授权。"
+        },
+        "en": {
+          "name": "Gmail",
+          "description": "Search and read Gmail messages. Create drafts or send mail with the appropriate scopes. Enable the Gmail MCP API in Google Cloud and authorize with an AI agent OAuth client."
+        }
+      },
+      "version": "1.0.0",
+      "endpoint": "https://gmailmcp.googleapis.com/mcp/v1",
+      "websiteURL": "https://developers.google.com/workspace/gmail/api/guides/configure-mcp-server",
+      "iconURL": "https://www.gstatic.com/images/branding/product/1x/gmail_2020q4_48dp.png",
+      "defaultAuthentication": "oauth"
     }
   ]
 }
